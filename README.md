@@ -34,12 +34,6 @@ scripts/run-postgres.sh
 go run main.go
 ```
 
-1. Deploy the application:
-
-```bash
-fly deploy
-```
-
 The application will be accessible at http://localhost:8080.
 
 This project was built with the help of:

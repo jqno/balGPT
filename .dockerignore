@@ -13,5 +13,3 @@ balGPT
 # Svelte build output
 **/node_modules
 **/public/build
-
-fly.toml
