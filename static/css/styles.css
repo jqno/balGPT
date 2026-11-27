@@ -86,3 +86,8 @@ th {
 #signInError {
   margin-top: 10px;
 }
+
+.form-container {
+  width: 40%;
+  margin: 0 auto;
+}
